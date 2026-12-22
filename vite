@@ -1,0 +1,62 @@
+
+error when starting dev server:
+  Plugin: vite:command-lock
+  Error: Found another Vite dev process for this project at http://localhost:5173/ (PID 71290).
+  Pass --bypass-lock to bypass this check.
+      at scanCommandLocks (file:///Users/vanshitasamtani/projects/weathersphere/node_modules/vite/dist/node/cli.js:751:9)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Object.publish (file:///Users/vanshitasamtani/projects/weathersphere/node_modules/vite/dist/node/cli.js:818:4)
+      at async BasicMinimalPluginContext.configureServer (file:///Users/vanshitasamtani/projects/weathersphere/node_modules/vite/dist/node/cli.js:862:3)
+      at async applyMiddlewares (file:///Users/vanshitasamtani/projects/weathersphere/node_modules/vite/dist/node/chunks/node.js:26117:84)
+      at async _createServer (file:///Users/vanshitasamtani/projects/weathersphere/node_modules/vite/dist/node/chunks/node.js:26029:3)
+      at async CAC.<anonymous> (file:///Users/vanshitasamtani/projects/weathersphere/node_modules/vite/dist/node/cli.js:975:18) {
+    plugin: 'vite:command-lock',
+    hook: 'configureServer'
+  }
+vanshitasamtani@Vanshitas-MacBook-Pro weathersphere % git --version
+git version 2.50.1 (Apple Git-155)
+vanshitasamtani@Vanshitas-MacBook-Pro weathersphere % git init
+Initialized empty Git repository in /Users/vanshitasamtani/projects/weathersphere/.git/
+vanshitasamtani@Vanshitas-MacBook-Pro weathersphere % git add .
+vanshitasamtani@Vanshitas-MacBook-Pro weathersphere % git commit -m "Phase 1: working R3F test scene"
+[main (root-commit) 8a3671d] Phase 1: working R3F test scene
+ Committer: Vanshita Samtani <vanshitasamtani@Vanshitas-MacBook-Pro.local>
+Your name and email address were configured automatically based
+on your username and hostname. Please check that they are accurate.
+You can suppress this message by setting them explicitly. Run the
+following command and follow the instructions in your editor to edit
+your configuration file:
+
+    git config --global --edit
+
+After doing this, you may fix the identity used for this commit with:
+
+    git commit --amend --reset-author
+
+ 15 files changed, 2772 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 .oxlintrc.json
+ create mode 100644 README.md
+ create mode 100644 index.html
+ create mode 100644 package-lock.json
+ create mode 100644 package.json
+ create mode 100644 public/favicon.svg
+ create mode 100644 public/icons.svg
+ create mode 100644 src/App.tsx
+ create mode 100644 src/index.css
+ create mode 100644 src/main.tsx
+ create mode 100644 tsconfig.app.json
+ create mode 100644 tsconfig.json
+ create mode 100644 tsconfig.node.json
+ create mode 100644 vite.config.ts
+vanshitasamtani@Vanshitas-MacBook-Pro weathersphere % 
+[201~git config --global user.email "samtanivanshita@gmail.com"
+git commit --amend --reset-author --no-edit
+git config --global user.name "Vanshita Samtani"
+git config --global user.email "samtanivanshita@gmail.com"
+git commit --amend --reset-author --no-edit
+git log -1 --format="%an <%ae>"
+git config --global user.name "Vanshita Samtani"
+git config --global user.email "samtanivanshita@gmail.com"
+git commit --amend --reset-author --no-edit
+git config --global --list
