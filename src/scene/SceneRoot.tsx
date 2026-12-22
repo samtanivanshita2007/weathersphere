@@ -3,6 +3,7 @@ import { Canvas } from '@react-three/fiber'
 import { OrbitControls } from '@react-three/drei'
 import SkyAndLight from './environment/SkyAndLight'
 import Terrain from './environment/Terrain'
+import GoldenGateBridge from './landmarks/GoldenGateBridge'
 import type { Setting } from '../config/locations'
 
 function formatTime(t: number) {
@@ -36,8 +37,9 @@ export default function SceneRoot() {
       <Canvas shadows camera={{ position: [7, 5, 8], fov: 35 }}>
         <SkyAndLight timeOfDay={time} />
         <Terrain setting={setting} />
+        {setting === 'bay' && <GoldenGateBridge />}
         <OrbitControls
-          target={[0, 0.3, 0]}
+          target={[0, 0.8, 0]}
           enablePan={false}
           minDistance={6}
           maxDistance={16}
